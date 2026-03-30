@@ -72,7 +72,7 @@ node.js-pre-training-practice/
 npm test
 
 # Test specific topics
-npm run test:js-ts
+npm run test:js-ts-all
 npm run test:docker-git
 npm run test:db-nosql
 ```
