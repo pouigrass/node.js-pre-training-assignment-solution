@@ -12,6 +12,6 @@ enum TodoStatus {
   COMPLETED = "COMPLETED",
 }
 
-type NewTodo = Omit<Todo, "id" | "createdAt">;
+type NewTodo = Omit<Todo, "id" | "createdAt" | "status">;
 
 export { Todo, TodoStatus, NewTodo };
