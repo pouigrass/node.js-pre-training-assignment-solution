@@ -12,6 +12,7 @@
     "test:docker-git": "jest tests/docker-git.test.js",
     "test:db-nosql": "jest tests/db-nosql.test.js",
     "test:js-ts-all": "jest --testPathPatterns=js-ts-task",
+    "test:todo-service": "jest tests/todo-service.spec.ts",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage"
   },
