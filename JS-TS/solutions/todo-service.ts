@@ -71,4 +71,8 @@ export class TodoService {
       return title.includes(term) || description.includes(term);
     });
   }
+
+  async list(): Promise<Todo[]> {
+    return this.api.getAll();
+  }
 }
